@@ -1,0 +1,149 @@
+/* css/style.css (basic adapted) */
+:root{
+  --blue: #007BFF;
+  --card: #fff;
+  --bg: #f5f5f5;
+  --text: #222;
+  --muted: #666;
+  --primary: #007BFF;
+  --accent: #ffb86b;
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--text);background:var(--bg);min-height:100vh;display:flex;flex-direction:column;}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:var(--blue);color:#fff;}
+.nav-left{font-size:20px;font-weight:700}
+.nav-center .nav-btn{background:#fff;color:var(--blue);padding:8px 14px;border-radius:8px;border:0;font-weight:600}
+.admin-btn{background:#ffb86b;color:#222;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+.container{max-width:980px;margin:24px auto;padding:0 16px;width:100%}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-bottom:18px;text-align:center}
+.primary{background:var(--primary);color:#fff;border:none;padding:10px 16px;border-radius:8px}
+.secondary{background:transparent;color:var(--text);border:1px solid #e6e6e6;padding:8px 12px;border-radius:8px}
+.big{padding:14px 22px;font-size:18px}
+.row{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:10px}
+.small-stats .stat{min-width:140px;background:linear-gradient(180deg, rgba(0,0,0,0.02), transparent);padding:10px;border-radius:8px}
+.highlight{font-size:32px;font-weight:700;margin-top:12px}
+.center-page{display:flex;align-items:center;justify-content:center;height:100vh}
+.login-card{width:360px;padding:20px}
+input{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;margin:8px 0}
+.footer{text-align:center;padding:10px;color:var(--muted);font-size:13px}
+body.dark{background:#0f1724;color:#e6eef8}
+
+/* Tambahan untuk dark mode */
+body.dark {
+  background: #0f1724;
+  color: #e6eef8;
+}
+
+body.dark .card {
+  background: #1e293b; /* abu gelap, mirip Tailwind slate-800 */
+  color: #e6eef8;      /* teks tetap terang */
+}
+
+body.dark .stat {
+  background: #273549; /* lebih gelap sedikit untuk kontras */
+}
+
+body.dark input {
+  background: #0f1724;
+  color: #e6eef8;
+  border: 1px solid #334155;
+}
+
+body.dark .primary {
+  background: #2563eb; /* biru tetap kontras */
+  color: #fff;
+}
+
+body.dark .secondary {
+  background: transparent;
+  color: #e6eef8;
+  border: 1px solid #334155;
+}
+
+/* Perbaikan tombol saat dark mode */
+body.dark button {
+  background: #1e293b;   /* abu gelap */
+  color: #e6eef8;        /* teks putih */
+  border: 1px solid #334155;
+}
+
+body.dark button:hover {
+  background: #334155;   /* lebih terang sedikit saat hover */
+}
+/* Admin button (navbar) */
+.admin-btn {
+  background: #0d6efd;
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.admin-btn:hover {
+  background: #0b5ed7;
+  color: #fff;
+}
+
+/* Bigger primary button */
+button.primary.big {
+  font-size: 22px;
+  padding: 18px 28px;
+}
+
+/* Repeat button custom */
+button.repeat {
+  background: #fff;
+  color: #0d6efd;
+  border: 5px solid #0d6efd;
+  padding: 18px 28px;
+  font-size: 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+button.repeat:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* Danger button */
+button.danger {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button.danger:hover {
+  background: #bb2d3b;
+}
+
+/* Stat grid */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+.stat {
+  background: #f8f9fa;
+  padding: 14px;
+  border-radius: 8px;
+  text-align: center;
+}
+.stat-value {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+/* Dark mode adjustments */
+body.dark .stat { background: #343a40; color: #f8f9fa; }
